@@ -1,6 +1,6 @@
 {
   "source": "casa-do-patrao-conteudos",
-  "fetchedAt": "2026-12-11T16:58:56.363Z",
+  "fetchedAt": "2026-12-12T08:39:52.984Z",
   "lastAddedCount": 0,
   "items": [
     {
@@ -268,12 +268,6 @@
       "type": "noticia"
     },
     {
-      "title": "Finalistas da Casa do Patrão se emocionam com surpresas de familiares e ex-moradores",
-      "href": "https://record.r7.com/casa-do-patrao/novidades/finalistas-da-casa-do-patrao-se-emocionam-com-surpresas-de-familiares-e-ex-moradores-16072026/",
-      "imageUrl": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/ASBIPOHLOBFXBCZWD6AKJF4274.png?smart=true&auth=309c90b26da06a39d554ef27a638fa42901083238518a3fa72e7df7eac32495b&width=677&height=380",
-      "type": "noticia"
-    },
-    {
       "title": "A verdadeira turma do Trampo! Confira imagens inéditas dos bastidores de Casa do Patrão",
       "href": "https://record.r7.com/casa-do-patrao/novidades/fotos/a-verdadeira-turma-do-trampo-confira-imagens-ineditas-dos-bastidores-de-casa-do-patrao-16072026-2/",
       "imageUrl": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/MY3M3BKD6ZD5JO5BB6UD66JEGI.png?smart=true&auth=de0f413db75eca6c67897321469a97e7f4be741e9d9f8d3bc024d439d9575e10&width=770&height=433",
@@ -314,6 +308,12 @@
       "href": "https://record.r7.com/casa-do-patrao/novidades/fotos/alianca-quebrada-fofoca-e-confusao-relembre-a-trajetoria-de-luiza-na-casa-do-patrao-15072026/",
       "imageUrl": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/Y3UFH7SEHNGL7PUEXUMDSOBLWU.png?smart=true&auth=c3bd818980cdf71997b98c3089d9b0fffb5423a6b87d29bf6b4840f6f972b300&width=770&height=433",
       "type": "foto"
+    },
+    {
+      "title": "Finalistas da Casa do Patrão se emocionam com surpresas de familiares e ex-moradores",
+      "href": "https://record.r7.com/casa-do-patrao/novidades/finalistas-da-casa-do-patrao-se-emocionam-com-surpresas-de-familiares-e-ex-moradores-16072026/",
+      "imageUrl": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/ASBIPOHLOBFXBCZWD6AKJF4274.png?smart=true&auth=309c90b26da06a39d554ef27a638fa42901083238518a3fa72e7df7eac32495b&width=677&height=380",
+      "type": "noticia"
     },
     {
       "title": "Bianca diz que João Victor foi 'arrogante' durante patronato | Live Tá na Rua",
